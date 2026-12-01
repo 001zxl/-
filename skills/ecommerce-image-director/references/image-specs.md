@@ -38,7 +38,7 @@ Always verify exact platform requirements when the task is listing-ready. Platfo
 - **Amazon**: main image commonly requires clean white background and high-resolution product clarity. Verify marketplace rules before final export.
 - **Shopify/Independent sites**: match theme layout; prepare square product cards, portrait detail blocks, and horizontal hero/banner variants as needed.
 
-## Verified Marketplace And Paid-Image Notes (Checked through 2026-11-28)
+## Verified Marketplace And Paid-Image Notes (Checked through 2026-12-01)
 
 Keep marketplace listing assets separate from feed posts, ads, livestream covers, and other promotional creative. The rules below are placement- and market-specific.
 
@@ -130,6 +130,13 @@ Keep these paid-media specifications separate from TikTok Shop PDP requirements.
 - Auto-post uses both dynamic and scheduled carousel formats. Dynamic carousels are assembled from the active asset library when TikTok identifies product growth potential and enough creatives; scheduled carousels are prepared single-item posts with creative, caption, and music that can be previewed as a unit. Do not use one approval record for both formats.
 - In the dynamic product view, assets can appear as single photos or 2-10-photo groups and show AI, enhanced, or original source plus New or Expire soon status. Review by exact product ID, source, date, expiry, and group sequence; when removing one photo from a group, retain at least two, and archive whether a single asset or the whole group was removed.
 - The Carousel Performance view currently exposes the top 10 creatives used in dynamic Auto-post, while product-level Live/Performance and Analytics > Channel Analytics > Carousel Details provide additional reporting. Log which creative was eligible and shown, its exposure frequency, clicks or product views, and conversion outcome; a top-10 view is not proof that every served combination was reviewed or exported.
+
+### TikTok Shop European Shoppable Photo AI Maker Beta
+
+- TikTok Shop's November 3, 2026 Shoppable Photo guide is scoped to the named Ireland, Germany, France, Italy, Spain, Poland, Netherlands, Belgium, Czech Republic, Austria, Greece, Portugal, and Hungary local markets and says the feature is still in testing rather than generally available. Verify the posting market and live Seller Center access before planning around it; do not apply this route to TikTok Shop US, Philippines, Vietnam, or a global account by analogy.
+- In eligible Seller Center accounts, `AI Photo Maker` can start from a selected product, style preferences, and an optional prompt. It can use a named TikTok handle as style inspiration or learn from the seller's own style, then automatically generate the post description, hashtags, and music. Treat the handle as a pattern reference, not permission to clone a creator's distinctive expression, identity, product presentation, copyrighted assets, or music. Record the inspiration source and rights decision, and review the final image, exact SKU, copy, hashtags, and audio before publication.
+- The workflow lets the seller choose whether to enable the AI-generated-content label. The same regional guide says its separate Auto-post route leaves AI-generated-media labels off by default. Treat either default as an unset compliance decision: record the actual route, production method, market, label setting, reviewer, and observed live label instead of assuming that platform generation or a default-off toggle satisfies disclosure duties.
+- Shoppable Photos can feed GMV Max carousel ads, but the guide says Product Card reporting then combines product-card and Shoppable Photo results. Keep organic Carousel Details, post IDs, and creative-level records alongside GMV Max reporting; do not attribute a blended Product Card result to the AI-made photo alone.
 
 ### Google Merchant Center Product Portfolio
 

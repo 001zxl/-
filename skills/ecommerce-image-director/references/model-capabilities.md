@@ -103,7 +103,7 @@ Workflow:
 
 QA: confirm that metadata survives the actual listing derivative; separately confirm that the image still accurately depicts the sold SKU. Metadata is not a substitute for product truth.
 
-## Verified Model Notes (Checked through 2026-11-20)
+## Verified Model Notes (Checked through 2026-12-02)
 
 Treat these as capability-routing notes, not guarantees of packaging fidelity. Re-check the live model documentation before production because model IDs, limits, and availability can change.
 
@@ -127,7 +127,7 @@ Treat these as capability-routing notes, not guarantees of packaging fidelity. R
 ### OpenAI Legacy GPT Image Retirement Gate
 
 - Treat `gpt-image-1` as shut down: OpenAI stopped standard API requests on October 23, 2026. Block saved jobs that still name it instead of retrying or silently substituting another route.
-- Treat `gpt-image-1.5`, `gpt-image-1-mini`, and `chatgpt-image-latest` as migration-only; OpenAI schedules all three to shut down on December 1, 2026 and now recommends `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`. Do not assume the ChatGPT-facing alias is a stable production pin.
+- Treat `gpt-image-1.5`, its `gpt-image-1.5-2025-12-16` snapshot, `gpt-image-1-mini`, and `chatgpt-image-latest` as shut down. OpenAI moved them to its past-deprecations table and the individual model pages now say they stopped accepting standard API requests on December 1, 2026. Block saved work that names any of them and migrate explicitly to `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`; do not treat a stale API schema entry or the former ChatGPT-facing alias as live availability.
 - Treat `gpt-image-2` and `gpt-image-2-2026-04-21` as migration-only for recurring work as well. OpenAI now schedules them to shut down on February 10, 2027 and recommends the 2.6 routes. Keep an existing approved job only long enough to complete an explicit regression-gated migration.
 - Before changing a recurring ecommerce pipeline, run a representative-SKU regression on the exact replacement and quality setting. Compare package geometry, logo and label text, colorway, material, transparent edges, mask behavior, multi-reference fidelity, output dimensions, latency, and cost.
 - Fail fast when a saved manifest names a retired route. Preserve the requested model ID and source assets, then require an explicit replacement chosen from the approved migration matrix; do not silently switch models inside a catalog batch because a replacement can change composition, identity fidelity, typography, and edit behavior.

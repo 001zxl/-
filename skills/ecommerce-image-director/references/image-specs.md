@@ -38,7 +38,7 @@ Always verify exact platform requirements when the task is listing-ready. Platfo
 - **Amazon**: main image commonly requires clean white background and high-resolution product clarity. Verify marketplace rules before final export.
 - **Shopify/Independent sites**: match theme layout; prepare square product cards, portrait detail blocks, and horizontal hero/banner variants as needed.
 
-## Verified Marketplace And Paid-Image Notes (Checked through 2026-12-01)
+## Verified Marketplace And Paid-Image Notes (Checked through 2026-12-04)
 
 Keep marketplace listing assets separate from feed posts, ads, livestream covers, and other promotional creative. The rules below are placement- and market-specific.
 
@@ -142,6 +142,8 @@ Keep these paid-media specifications separate from TikTok Shop PDP requirements.
 ### Google Merchant Center Product Portfolio
 
 - Treat Google product imagery as a portfolio rather than one all-purpose square. For the primary `image_link`, use a sharp, complete hero at a recognizable front or three-quarter angle; aim for 1500 x 1500 px or larger and roughly 75%-90% product occupancy without cutting the silhouette.
+- Inventory every `image_link` and `additional_image_link` below 500 x 500 px before January 31, 2027. Google says that date begins enforcement of a 500 x 500 px minimum across all product categories and marketing methods; warnings have been available in `Products > Needs attention > View history` since April 14, 2026. The rule names primary and additional images, so do not silently apply it to `lifestyle_image_link` without rechecking the current attribute specification.
+- Treat Google's automatic optimization of some sub-500 px files as a temporary platform derivative, not an approved master. Replace the source feed image with a new, direct, crawlable URL for an exact-SKU file at or above the floor, preserve required AI provenance metadata, and verify the crawled thumbnail and warning state. Keep 1500 x 1500 px or larger as the quality target where zoom and Store Badges matter; the new 500 px floor is not a production recommendation.
 - Keep at least one white or light-neutral solid-background product image in the submitted portfolio. Where catalog depth justifies it, target five or more additional images across alternate clean angles, authentic use context, close details, packaging, and included accessories instead of repeating the same hero treatment.
 - Map the asset to the correct feed role: `image_link` is the default product image, `additional_image_link` accepts up to 10 supplementary views, and `lifestyle_image_link` carries authentic staged or in-use context. A lifestyle primary can be eligible, but it is not a substitute for an unobstructed exact-SKU view or the clean-background asset in the portfolio.
 - Keep promotional text, watermarks, borders, added retailer logos, unrelated products, and generic stand-ins out of the main product image. Preserve a unique image for every materially different variant, and keep all source URLs stable, public, and crawlable.

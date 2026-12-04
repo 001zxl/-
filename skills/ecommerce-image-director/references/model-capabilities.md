@@ -266,12 +266,26 @@ Treat these as capability-routing notes, not guarantees of packaging fidelity. R
 - Layer extraction is an editing aid, not a fidelity guarantee. Inspect masks, regenerated gaps, product edges, logos, packaging text, color, and legal copy before export; rebuild critical product and claim layers from verified sources when decomposition is imperfect.
 - For template Autofill, bind fields to a locked SKU-and-copy manifest, render a small representative set first, and inspect overflow, font substitution, image crop, variant mapping, offer dates, and metadata on the exported derivative before allowing a batch to publish.
 
+## Canva Craft Multi-Reference Design Route (Checked 2026-12-04)
+
+- Use Canva Craft as a candidate when one composition must combine a real product, person, sketch or layout, and palette or texture references. Canva now documents up to 12 reference images per prompt in Dream Lab and its public API, with global availability.
+- Assign every reference one explicit role before upload and keep the strongest exact-SKU photo first in the product-identity hierarchy. Start with the smallest sufficient set; a 12-image allowance can also merge incompatible variants, packaging, props, people, or style cues.
+- Canva describes a plan-first route that resolves layout, hierarchy, text, source elements, and whether each part is kept, edited, or removed before rendering. Use that structure for poster, ad, and social variants, but treat the claimed exact-product retention and unchanged regions as vendor-described behavior until a representative SKU passes packaging, logo, text, color, geometry, and local-edit regression.
+- Use Magic Layers after the direction is accepted so text and elements can be corrected or repositioned. Archive the source references and their roles beside the layered master, replace critical product/copy layers with canonical assets when needed, and run final-file QA; editability is not evidence of product truth or publish readiness.
+
 ## Recraft V4 Styles Routing (Checked 2026-08-28)
 
 - Use Recraft V4 Styles as a candidate when a campaign needs repeatable art direction across many different compositions. The current API documentation supports one to ten style-reference images and dedicated raster/vector, standard/Pro routes; a saved `style_id` or references attached directly to a generation can carry the style into later requests.
 - Choose `precise` when rendering technique, palette, composition, and lighting should stay tightly aligned; choose `flexible` when the campaign needs more variation around the same mood. Start with one clean, rights-cleared reference, then add similar references to sharpen the match or deliberately diverse references to widen its range.
 - Keep style consistency separate from product identity. A style reference may govern lighting, texture, color, and composition, but the real SKU photos still govern package shape, logo, label, colorway, included items, and claims. Benchmark both locks together before scaling a catalog batch.
 - Record the resolved `style_id`, compatible model, match mode, reference files, and rights status in the campaign manifest. The API rejects simultaneous `style_id` and inline style references, and a custom style must be reused with a compatible model.
+
+## Recraft Saved Product Assets (Checked 2026-12-04)
+
+- Use Recraft Studio's Asset Library as a candidate identity input for a recurring product or character across a series. A saved Product or Character can contain up to 10 images plus a description of up to 300 characters, can be called by name in Create or Chat, and can be combined with other saved assets in one prompt.
+- Build one saved product asset from one exact SKU or a deliberately documented compatible variant family. Use real front, back, side, closure, material, and detail views; keep the description factual and exclude invented claims, offers, certifications, ingredients, or features. Record the asset name, source-file hashes, SKU/variant scope, description version, and approver.
+- Verify the selected model before production. Recraft says assets work with its default Create/Chat model and other models that edit images, while Styles and some models do not use them. A visible asset attachment is therefore not proof that the chosen route honored it.
+- Treat the saved asset as a reusable reference bundle, not an approved digital twin. Compare every output with the canonical product sources for geometry, logo, label, colorway, material, included items, and packaging text, and rebuild or version the asset when the physical SKU or packaging changes.
 
 ## Recraft V4.1 Flash V2 Draft-To-Refine Route (Checked 2026-11-20)
 

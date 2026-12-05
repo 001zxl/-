@@ -87,6 +87,13 @@ Keep marketplace listing assets separate from feed posts, ads, livestream covers
 
 This does not prohibit bold text, stickers, generated scenes, or creator-style hooks in separate promotional placements when those placements allow them. Never reuse a promotional cover as a PDP main image without a fresh compliance check.
 
+### TikTok Shop United States LIVE Auction Listings
+
+- For LIVE Auction listings, apply the December 3 pre-publication review as a separate gate from the ordinary PDP image baseline. The main image must clearly show the actual auction item, and the title must identify the same item; a gavel graphic, logo, placeholder, irrelevant image, or mismatched main image can block publication.
+- Map one product link to one physical auction item, including Temporary Listings. Do not place different collectibles, condition grades, or substitute items under one link, and do not reuse a sold unit's evidence set for another same-model item.
+- Show the complete item and its actual condition. A pre-owned, refurbished, or damaged item cannot rely only on stock imagery, a solid-color placeholder, or a brand logo. Capture the exact unit, visible defects, specifications and quantity, included accessories, certificates where applicable, original packaging, required qualifications, and shipping-relevant condition before the LIVE.
+- Keep main image, title, description, livestream presentation, pinned product link, and fulfilled unit aligned. Route the asset through the unique-item condition-evidence gate, preserve the listing ID and dated photo set, and re-submit after any review failure rather than replacing the image with a generic cleaner exemplar.
+
 ### TikTok Image Ads Carousels
 
 Keep these paid-media specifications separate from TikTok Shop PDP requirements. Verify the live Ads Manager account and market before export because format availability can vary.

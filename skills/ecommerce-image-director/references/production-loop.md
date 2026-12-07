@@ -217,6 +217,15 @@ When a Shopify store is eligible for Agentic Storefronts, treat the product-medi
 - Compare every creative derivative against the evidence set for hue, saturation, translucency, luster, inclusions, surface texture, proportions, stone count, setting, wear, and defects. Reject the derivative if a filter, abnormal-color light, excessive retouch, crop, reflection, prop, hand, or overlay changes the buyer's likely judgment.
 - Show certificates and grading reports without blocked information, preserve their exact wording and item mapping, and prevent AI or layout tools from reconstructing numbers, seals, grades, origin, treatment, or conclusions. If the creative cannot retain those facts exactly, use the original evidence capture or verified typesetting instead.
 
+### 4G. Performance Max Landing-Page Image Extraction Gate
+
+For every new Google Performance Max campaign, make image extraction an explicit release decision rather than inheriting or assuming an account default:
+
+1. Record the campaign ID, creation surface, landing-page domains, intended `GENERATE_IMAGE_EXTRACTION` status, account-level Dynamic images status, reviewer, and approval date. From December 4, 2026, new campaigns default to campaign-level `OPTED_IN` even when the account-level control is off.
+2. If extraction is enabled, inventory the high-resolution landing-page images that Google can reach and approve them as a paid-media source pool. Check exact SKU and variant, rights, people and brands, current offers, claims, AI provenance and disclosure, and whether the image remains truthful when separated from its page context and cropped across Search, YouTube, Display, Discover, Gmail, and Maps.
+3. If extraction is not approved, set campaign-level `GENERATE_IMAGE_EXTRACTION=OPTED_OUT` explicitly before launch. In API updates, read the existing repeated `asset_automation_settings` array and send back every intended entry because replacing one setting replaces the whole array rather than merging it.
+4. After launch and after any landing-page, catalog, promotion, rights, or automation-setting change, compare the approved source pool with the Asset report and representative served creatives. Remove or disable any derivative with a wrong product, stale offer, unsupported claim, unsafe crop, missing label, unclear rights, or unapproved visual source.
+
 ### 5. QA Score
 
 Score from 1-5:

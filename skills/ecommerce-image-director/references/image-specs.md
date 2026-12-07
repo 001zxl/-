@@ -38,7 +38,7 @@ Always verify exact platform requirements when the task is listing-ready. Platfo
 - **Amazon**: main image commonly requires clean white background and high-resolution product clarity. Verify marketplace rules before final export.
 - **Shopify/Independent sites**: match theme layout; prepare square product cards, portrait detail blocks, and horizontal hero/banner variants as needed.
 
-## Verified Marketplace And Paid-Image Notes (Checked through 2026-12-04)
+## Verified Marketplace And Paid-Image Notes (Checked through 2026-12-07)
 
 Keep marketplace listing assets separate from feed posts, ads, livestream covers, and other promotional creative. The rules below are placement- and market-specific.
 
@@ -156,6 +156,13 @@ Keep these paid-media specifications separate from TikTok Shop PDP requirements.
 - Keep promotional text, watermarks, borders, added retailer logos, unrelated products, and generic stand-ins out of the main product image. Preserve a unique image for every materially different variant, and keep all source URLs stable, public, and crawlable.
 - Treat an image replacement as a staged feed migration. Publish the approved derivative at a new direct image URL, verify a clean `200 OK`, matching extension/MIME type, Googlebot access, and the submitted thumbnail, then monitor `Products > Needs attention`, history, and the product detail page. Reusing the old URL can delay detection for up to 6 weeks; a new URL normally prompts a 24-72-hour recrawl.
 - Google can keep serving the previously approved image for up to 30 days while a replacement is reviewed. During that window, do not change color, pattern, bundle, count, packaging, or other attributes in a way that conflicts with the fallback image. If the mismatch is material, revert the attribute change or use a new item ID rather than knowingly serving an old visual against new product data.
+
+### Google Performance Max Landing-Page Image Extraction
+
+- For every new Performance Max campaign created on or after December 4, 2026, record the campaign-level `GENERATE_IMAGE_EXTRACTION` setting explicitly. Google now defaults new campaigns to `OPTED_IN` across the Google Ads API, UI, and Editor even when account-level Dynamic images are disabled; an unset campaign no longer proves that landing-page image extraction is off.
+- When enabled, treat every high-resolution image on the provided landing pages as a possible paid-media source across Search, YouTube, Display, Discover, Gmail, and Maps. Before launch, inventory the allowed domains and source URLs and reject stale offers, wrong variants, unsupported claims, unclear rights, unapproved people or brands, missing disclosure, and images whose crop or context becomes misleading outside the page.
+- Keep campaign creation, later setting changes, and actual delivery as separate approval points. Save the intended setting and source pool before launch, preview representative placements, then audit the Asset report or served creative for exact SKU, rights, copy, claim, crop, provenance, and disclosure. A rights-cleared public page is not automatically a current or brand-approved ad library.
+- API updates replace the repeated `asset_automation_settings` array rather than merging one item. Retrieve the current array and preserve every other intended entry, such as text-asset automation, before changing image extraction; otherwise an image-governance update can silently clear unrelated controls.
 
 ### Google Advertising AI Labels
 

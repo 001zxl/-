@@ -103,7 +103,7 @@ Workflow:
 
 QA: confirm that metadata survives the actual listing derivative; separately confirm that the image still accurately depicts the sold SKU. Metadata is not a substitute for product truth.
 
-## Verified Model Notes (Checked through 2026-12-02)
+## Verified Model Notes (Checked through 2026-12-09)
 
 Treat these as capability-routing notes, not guarantees of packaging fidelity. Re-check the live model documentation before production because model IDs, limits, and availability can change.
 
@@ -321,9 +321,19 @@ Treat these as capability-routing notes, not guarantees of packaging fidelity. R
 - Treat `Edit object > Rotate object` as a beta concept and secondary-angle aid, never as evidence of an unseen product side, included accessory, condition, defect, packaging panel, or unique-item truth. It works best on one non-overlapping object, may fail to detect objects, is desktop-only, cannot rotate a background, and limits rotation and tilt to 90 degrees. Accept a new angle for production only when it is reconciled with real multi-angle photography, an approved 3D/digital-twin source, or the physical sample.
 - Keep these controls in the finishing stage after SKU identity and copy approval. A familiar editing UI, preserved-looking composition, or controllable light/angle does not eliminate generation drift; retain the canonical source and run product, text, claim, color, geometry, crop, and metadata QA on every derivative.
 
-## Google Gemini Image Routing (Checked 2026-10-08)
+## Google Gemini Image Routing (Checked 2026-12-09)
 
 Use the exact model route instead of treating every Nano Banana workflow as equivalent. These are official capability limits, not guarantees that generated packaging, labels, or claims are accurate.
+
+### Nano Banana 3 Precision-Edit And Layered-Master Route
+
+- Use `gemini-nano-banana-3` as the first benchmark when a catalog or campaign workflow needs an editable master rather than only a flattened render. The GA route supports generation, multi-turn editing, up to 14 recommended image references, binary-mask editing, native RGBA cutouts, raster layer decomposition, editable layered SVG output, and direct upsampling. Keep the real SKU packshot and verified copy above model output in the identity hierarchy; vendor claims about product consistency and crisp packaging text are benchmark hypotheses, not approval.
+- Choose the output contract deliberately. Normal generation supports 1K, 2K, 4K, and 8K presets; API/SDK requests can also use custom dimensions from roughly 512 x 512 through 2048 x 2048 with aspect ratios from 1:8 through 8:1. Omitting `imageSize` defaults to a 1K ceiling, while Google recommends 2K for dense text or fine texture. Save the requested and returned dimensions and inspect actual pixels, crop, packaging, material, and text before treating an upscale as new source detail.
+- Use binary masks for tightly bounded product retouching only at 2K or below. The opaque base image and lossless black/white PNG mask must have identical oriented dimensions; output stays at the exact base-image dimensions. Masking strongly preserves unmasked areas but is not pixel-for-pixel identity, uses a soft boundary blend, and does not update shadows outside the mask unless they are included. Compare protected packaging, logo, color, fine edges, and the mask transition against the canonical source.
+- Route clean cutouts to native RGBA PNG and photo composites to raster layer decomposition. A decomposed scene normally returns one inpainted opaque background plus 3-6 aligned transparent foreground layers, each billed as a separate image. Inspect alpha edges on light and dark backgrounds, regenerated gaps, alignment, z-order, contact shadows, and semi-transparent glass, smoke, water, fur, or fine appendages; Google explicitly says transparent output is not a pixel-exact segmentation or physically accurate relighting result.
+- Use `SVG_LAYERING` for posters, ad banners, slides, and localization masters that benefit from live text and named layers. The result includes a self-contained layered SVG plus a flattened PNG preview, but embedded raster layers are capped at 2K even when the preview is requested at 4K or 8K. Replace packaging, prices, claims, ingredients, warnings, barcodes, certifications, and legal copy with canonical editable assets and compare the SVG render with the approved flat master before export.
+- Plan for the serving contract. Nano Banana 3 is GA only on the `global` endpoint; regional and multi-region endpoints return 404, and data residency plus CMEK are not supported at launch. Full 8K RGBA files can reach roughly 80-155 MB and time out in unary calls, so send large or multi-layer outputs directly to Cloud Storage or use a stored background Interactions API job. Keep every multi-turn session on Nano Banana 3 and preserve returned thought signatures because its history is not cross-model compatible.
+- Every generated or edited output carries SynthID and C2PA Content Credentials. Preserve and read back the final delivery file, but keep platform-specific disclosure and Merchant Center IPTC decisions separate; provenance does not prove SKU truth, rights, claim support, or approval.
 
 ### Nano Banana 2.1 And Pro
 

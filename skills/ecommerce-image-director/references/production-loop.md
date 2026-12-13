@@ -133,6 +133,17 @@ When the tool supports structured or layered output, preserve a reusable campaig
 - Canva's current MCP/API route can also generate images, remove backgrounds, convert a flat result into Magic Layers, resize, export, and Autofill templates, with service accounts for higher-volume workflows. Lock every Autofill field to the approved SKU/copy manifest, render a representative batch before scaling, and require human review plus final-file readback for product identity, variant mapping, text overflow, crop, offer dates, rights, disclosure, and metadata. An editable result or successful API call is not publish approval.
 - Seedream 5.5's current API can split one image into a background plus as many as 99 layers and return rich-text OCR for regular text layers. Use it as another editable-master candidate, but reconcile every returned layer against the flat source, inspect masks, gaps, z-order, transparency, OCR characters, and font substitution, and replace product, logo, price, claim, and legal-copy layers with canonical assets before export.
 
+### 4A.1 Whole-Project Creative-Agent Gate
+
+When an agent can turn one brief into a multi-format campaign project, govern the project graph rather than approving only its most polished page:
+
+- Freeze a deliverable matrix before the run: channel, audience, SKU or variant, asset role, dimensions, approved copy and claims, source rights, disclosure, approver, and export target. Keep product identity and verified copy as canonical inputs outside the agent's project.
+- Record every connected source and its permission scope. Brand kits, websites, PDFs, email, chat, meeting context, and older designs can guide the project, but they can also contain stale drafts or unapproved facts; trace material decisions back to an authoritative source.
+- Add review checkpoints after the campaign map, first representative artifact, and cross-format adaptation. Approve the structure before the agent expands the set, and branch from approved masters instead of letting one unreviewed derivative become the source for every channel.
+- After any background run, reconcile the actual project against the deliverable matrix and inspect every exported file for exact SKU, variant, product geometry, logo and packaging, price and offer dates, claims, rights, crop, text overflow, font/color, disclosure, links, metadata, and channel rules. A completed job, editable project, or automatically applied brand is not publish approval.
+
+Canva Cora is a current example: it can build editable multi-format projects in Canva Design Format, use Brand Kit and connected-app context, ask for input, and continue in the background. Record the Canva workspace, Cora tier, brief and Brand Kit versions, connected sources, project identifier, checkpoints, export hashes, and reviewers; verify live plan availability before scheduling production.
+
 ### 4B. Revision Lineage And Recipe Reuse
 
 When a generation is close to approval, continue from that asset and its exact recipe instead of rebuilding the concept from a fresh prompt:

@@ -115,6 +115,8 @@ Useful images:
 
 Scale gate: anchor room scenes and comparison graphics to verified dimensions or a real reference object. Do not enlarge the product through perspective, miniature surroundings, or generated 3D/material effects that imply features the delivered item does not have.
 
+TikTok Shop United States AI-video gate: for **Indoor Furniture**, where AI-generated promotional video is used, display the exact verified dimensions in the video description or as clear on-screen text (for example, L × W × H or W × D × H). Review the opening frame, cover, full video, PDP and selected SKU together: visual scale must agree with the stated dimensions. This is a US, AI-video rule; it does not authorize text overlays on a clean PDP main image or substitute a size claim for real scale proof.
+
 #### Textiles And Soft Furnishings
 
 For bedding, fabric, rugs, curtains, blinds, and furniture covers, lock the actual pattern, stitching, composition, texture, thickness, density, pile height, dimensions, coverage, fit, and required hardware before generating a room scene or demonstration.
@@ -137,6 +139,10 @@ TikTok Shop United States AIGC gate: keep the same sellable product and configur
 ### Mother & Baby, Pet
 
 Proof needs: safety, softness, material, ease of use, real-life scene, cleaning/storage.
+
+#### Toys
+
+For TikTok Shop United States AI-generated promotional video for Classic & Novelty Toys, show the exact verified dimensions in the description or as clear on-screen text (for example, L × W × H). Review opening frame, cover, full video, PDP and selected SKU together; do not use a child, adult, room, forced perspective, or miniature surroundings to imply a scale that conflicts with the stated size. This applies to US AI-video promotion, not to clean PDP-main-image overlays.
 
 Useful images:
 - Warm lifestyle scene.

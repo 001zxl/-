@@ -144,6 +144,17 @@ When an agent can turn one brief into a multi-format campaign project, govern th
 
 Canva Cora is a current example: it can build editable multi-format projects in Canva Design Format, use Brand Kit and connected-app context, ask for input, and continue in the background. Record the Canva workspace, Cora tier, brief and Brand Kit versions, connected sources, project identifier, checkpoints, export hashes, and reviewers; verify live plan availability before scheduling production.
 
+### 4A.2 Multi-Model Comparison And Recipe Gate
+
+When one creative surface can send the same concept through several providers, treat it as a benchmark harness rather than letting the most attractive first result choose the production model:
+
+- Freeze one comparison brief with exact SKU, reference roles, output role and dimensions, protected product/copy regions, approved claims, rights, disclosure, and pass/fail checks. Give each candidate a named test role and keep generation, editing, and video routes separate.
+- Record the surface, displayed provider/model name, take ID, prompt, references, exposed settings, output hash, credits, latency, and parent-child relationship. Recheck the selected provider's current documentation before production because an aggregator may expose an older model generation or a narrower control set than the direct route.
+- Compare candidates against canonical product sources, not against each other. Score product geometry, packaging and text, color/material, reference adherence, local-edit drift, crop, output size, cost, and latency; keep the approved parent and rerun final-file QA after layers, resize, or export.
+- Treat a saved recipe as versioned lineage, not a platform endorsement or reusable approval. Replace template inputs, verify the actual model-specific controls, and review every output when the recipe is adapted to another SKU, market, language, or channel.
+
+Canva Dream Lab is a current example: its December 16 release places more than 15 image, video, and audio models in one picker, can compare takes side by side, saves each take and settings, and offers recipes that bundle prompt, model, and settings. Canva also says reference and output controls vary by chosen model, so its advertised up-to-16-reference workflow ceiling must not be copied into every route's contract.
+
 ### 4B. Revision Lineage And Recipe Reuse
 
 When a generation is close to approval, continue from that asset and its exact recipe instead of rebuilding the concept from a fresh prompt:

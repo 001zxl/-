@@ -155,6 +155,8 @@ When one creative surface can send the same concept through several providers, t
 
 Canva Dream Lab is a current example: its December 16 release places more than 15 image, video, and audio models in one picker, can compare takes side by side, saves each take and settings, and offers recipes that bundle prompt, model, and settings. Canva also says reference and output controls vary by chosen model, so its advertised up-to-16-reference workflow ceiling must not be copied into every route's contract.
 
+Ideogram's December 18 unified v2 API is another current example: one broker key and common request/response conventions can reach Ideogram plus selected OpenAI and Google image routes, while the model remains explicit in the endpoint path and model-specific fields still differ. Pin the broker endpoint rather than `auto` for repeatable production, re-read the live v2 model guide instead of relying on an abbreviated launch table, and keep direct-provider model IDs and contracts separate. Use `dry_run=true` to validate and quote every distinct request before scaling, but do not treat a quote as a balance, rate-limit, safety, or final-charge check; reconcile completed usage and download expiring results into the campaign archive.
+
 ### 4B. Revision Lineage And Recipe Reuse
 
 When a generation is close to approval, continue from that asset and its exact recipe instead of rebuilding the concept from a fresh prompt:

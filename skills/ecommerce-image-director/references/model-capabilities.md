@@ -103,7 +103,7 @@ Workflow:
 
 QA: confirm that metadata survives the actual listing derivative; separately confirm that the image still accurately depicts the sold SKU. Metadata is not a substitute for product truth.
 
-## Verified Model Notes (Checked through 2026-12-09)
+## Verified Model Notes (Checked through 2026-12-20)
 
 Treat these as capability-routing notes, not guarantees of packaging fidelity. Re-check the live model documentation before production because model IDs, limits, and availability can change.
 
@@ -123,6 +123,14 @@ Treat these as capability-routing notes, not guarantees of packaging fidelity. R
 - The current Image API supports custom `WIDTHxHEIGHT` sizes with both dimensions divisible by 16 and aspect ratios from 1:3 to 3:1; sizes above 2560 x 1440 are experimental and the documented maximum is 3840 x 2160, subject to pixel/edge limits. Use a final platform crop and pixel check rather than assuming an arbitrary request is accepted or delivered exactly.
 - Both routes support transparent background with PNG or WebP output. Inspect cutout edges, translucency, shadows, package text, and the final composited delivery file; transparent output is not an identity lock. OpenAI describes improved edit consistency and infographic layout, but verify every brand mark, SKU, claim, and tiny label from the physical source.
 - Pin a dated model snapshot when reproducibility matters, and compare Flare/Sunburst against one approved packshot and a small representative SKU set before switching a production catalog. ChatGPT's template, sketch, and comment interfaces are product features; do not imply that they are separate Image API parameters.
+
+### Microsoft MAI Image 2.7 And Flash Controlled Product Route
+
+- Use `MAI-Image-2.7` as a candidate for detail-sensitive product and brand imagery, controlled image edits, text-bearing layout exploration, and transparent product assets. Use `MAI-Image-2.7-Flash` as the speed and cost candidate, then compare both on the same representative SKUs instead of treating the vendor's benchmark rankings or production-ready wording as proof of package, logo, text, color, material, or geometry fidelity.
+- Keep the Microsoft Foundry route explicit. Its image-generation and image-edit endpoints return PNG, and the edit route accepts up to five JPEG or PNG references. Assign every input one role, keep the canonical packshot first, and reject outputs that merge SKUs, invent included items, alter labels, or borrow incompatible colorways. The model card documents a 4,194,304-pixel output ceiling, equivalent to 2048 x 2048, while allowing either side to exceed 2048 if the total stays within the ceiling; check the delivered dimensions rather than inferring a square-only limit.
+- Treat prompt enhancement as part of the route. Microsoft's model card says additional models modify prompts before MAI Image 2.7 receives them, so archive the original prompt, deployment name and version, reference order and hashes, request fields, output hash, and acceptance result. Do not assume the original prompt alone fully reproduces a derivative or that a successful request proves the product identity was preserved.
+- Treat transparent background as a production intermediate. Inspect alpha edges, semitransparent materials, glass, reflections, shadows, holes, hair or fur, fine appendages, and the final composite on light and dark backgrounds. Rebuild packaging copy, prices, claims, ingredients, warnings, barcodes, and legal text from verified source data even when the model renders short text cleanly.
+- Keep preview, price, and wrapper contracts separate. Microsoft announced both 2.7 routes in public preview on Foundry at approximate launch prices of USD 35 and USD 10 per 1,000 images; verify the live region, quota, version, price, data terms, and service status before a catalog batch. Adobe's December 16 partner-model matrix lists MAI Image 2.7 and Flash only for Text to Image in Firefly, even though the direct model supports editing. Record the actual surface and do not transfer Foundry edit, reference, transparency, output, or price assumptions into Adobe unless that live Adobe workflow exposes them.
 
 ### OpenAI Legacy GPT Image Retirement Gate
 

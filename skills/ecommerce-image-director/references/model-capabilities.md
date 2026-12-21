@@ -103,7 +103,7 @@ Workflow:
 
 QA: confirm that metadata survives the actual listing derivative; separately confirm that the image still accurately depicts the sold SKU. Metadata is not a substitute for product truth.
 
-## Verified Model Notes (Checked through 2026-12-20)
+## Verified Model Notes (Checked through 2026-12-21)
 
 Treat these as capability-routing notes, not guarantees of packaging fidelity. Re-check the live model documentation before production because model IDs, limits, and availability can change.
 
@@ -115,6 +115,14 @@ Treat these as capability-routing notes, not guarantees of packaging fidelity. R
 - Route simple icons, logos, and flat campaign graphics to the new SVG output only as a vector draft. SVG generation requires `n=1`, does not support editing, streaming, partial images, compression, external resources, scripts, or embedded raster images. Inspect paths, lettering, brand ownership, and print behavior; do not use a generated SVG as proof that a trademark, package, certification, or regulated mark is accurate or authorized.
 - Route short looping social or display experiments to GIF output only when the placement accepts GIF. The Image API supports 2-16 frames and 20-2000 ms per frame; frame count, dimensions, and number of outputs share a total pixel budget. Review every frame for product identity, motion physics, label stability, loop seam, disclosure, and platform support, then convert to a native video format when the target placement requires video rather than GIF.
 - The current guide prices image output at USD 30 per million billable output tokens and lists `low`, `medium`, `high`, `xhigh`, and `max` quality for both 2.6 routes. Record model, complexity, quality, size, input count, output token use, latency, and final accepted derivative; equal token rates do not guarantee equal per-image cost or ecommerce fidelity.
+
+### Meta Muse Image 2 Controlled Product And Ad-Creative Route
+
+- Use Muse Image 2 as a candidate for product and poster generation, iterative image editing, and Meta-bound ad-creative exploration. Meta's December 16 release says the model powers improved product, poster, portrait, place, and illustration generation/editing in Muse and Meta AI, is available through Meta Model API and Muse Code, and will power image generation in Meta Advantage+ creative. Treat those as separate product surfaces rather than one interchangeable contract.
+- Freeze the surface, model/version shown, prompt, source-product references and roles, output dimensions, output hash, placement, and acceptance result. The launch announcement does not publish a universal reference-image count, size/format envelope, API price, or identity-preservation guarantee, so verify the live endpoint or UI controls before each production batch and do not import limits from third-party wrappers.
+- Keep canonical packshots, logos, packaging copy, prices, claims, ingredients, warnings, barcodes, and legal text outside the generated result. Meta describes improved realism, precise edits, and crisp text for product posters, but these are route-selection signals rather than proof that an exact SKU, label, color, material, included item, or claim survived generation.
+- Separate generation provenance from channel approval. Meta explicitly says images and videos generated in Muse or Meta AI carry its invisible Content Seal when shared on Meta apps; the same announcement does not make that exact promise for Meta Model API, Muse Code, Advantage+ creative, or exported files. Read back the delivered asset where possible, record the actual surface and disclosure state, and follow the destination's current AIGC rules instead of assuming Content Seal survives every download, edit, upload, or ad workflow.
+- Benchmark the model on representative packaging-heavy SKUs before using it for catalog scale or Meta ad automation. Compare product geometry, logo and small copy, material and color, reference adherence, unchanged-region drift, crop, output size, latency, cost, disclosure behavior, and accepted-output rate against an approved route; an Advantage+ suggestion or publishable ad candidate is not product-truth approval.
 
 ### GPT Image 2.5: Fast Concepts Versus Precise Edits
 

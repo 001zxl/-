@@ -1,5 +1,11 @@
 # Source Log
 
+## 2026-12-21 Update
+
+- Meta's December 16 Muse Image 2 announcement adds a reusable product and ad-creative route that earlier scans missed. Meta says the model generates and edits products and posters with improved realism, is available in Muse, Meta AI, Meta Model API, and Muse Code, and will power image generation in Meta Advantage+ creative. Added surface-specific routing, representative-SKU comparison, deterministic packaging/copy reconstruction, and live contract checks because the launch page does not publish one universal reference, size, format, price, or identity-fidelity contract. https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/ and https://ai.meta.com/media-generation/
+- Meta explicitly says output generated in Muse or Meta AI carries Content Seal when shared on its apps, but the same announcement does not extend that exact promise to Meta Model API, Muse Code, Advantage+ creative, or exported files. Added a provenance-surface and final-asset readback gate instead of treating an invisible watermark, successful generation, or ad-surface integration as product-truth or disclosure approval. https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+- Rechecked post-December-20 official/current OpenAI, Google Gemini, Meta, Microsoft, Canva, TikTok Shop/TikTok Ads, Amazon, Shopify, Walmart, Douyin, Xiaohongshu, and searchable Taobao/Tmall/JD materials, plus official/searchable Recraft, Ideogram, Adobe, MiniMax, and ByteDance Seed surfaces. No newer post-baseline still-image release, exact marketplace size change, category-specific visual-slot rule, or independently supported cross-platform style shift cleared the update gate, so `trend-watch.md`, `pattern-library.md`, `image-specs.md`, and `category-playbook.md` were not changed.
+
 Use this as a lightweight trail of external references consulted for trend/spec updates. Refresh links before current-trend projects because platform rules and visual trends change.
 
 ## 2026-12-20 Update

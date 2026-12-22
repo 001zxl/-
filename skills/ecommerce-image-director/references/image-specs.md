@@ -50,6 +50,13 @@ Keep marketplace listing assets separate from feed posts, ads, livestream covers
 - Run a cross-surface consistency check across title, attributes, main images, detail images, certificate/report links, physical label, and fulfillment SKU. A visually polished evidence card cannot cure a mismatched model, expired or unrelated document, missing warning, or false performance claim.
 - The national list can change and platforms map it to their own categories and publication forms. Verify the current list, exact leaf category, required fields, and platform enforcement state before upload; this gate adds no universal image dimension or slot order.
 
+### Douyin Product-Information Main Images
+
+- Use Douyin E-commerce's December 21, 2026 general product-information rule as the default listing baseline unless a live leaf-category rule is more specific. Prepare at least three distinct main images. Put a complete front-facing real view of the sold product in slot 1, then use side, back, flat-lay, and detail evidence without repeating the same image or angle.
+- Keep the default main-image set free of text and watermarks other than the product's real brand logo. Match the visible count, color, specification, bundle contents, and surrounding objects to the sale unit, and do not let unrelated products or props imply that they are included.
+- Do not replace the sold physical subject with a virtual image, effect render, comic, text-only card, solid-color placeholder, packaging-only image, person-only image, or other unrelated surrogate. AI-assisted cleanup or staging still needs a clearly identifiable real-product evidence path and exact-SKU comparison; it does not turn a generated stand-in into an acceptable first image.
+- Treat this as the general floor, not permission to ignore stricter category evidence. The same rule states that a special rule overrides a general one. If a verified leaf-category rule requires or permits standard information, labels, certification marks, packaging, fixed slot order, extra images, or another format, follow that narrower current rule only for its stated category and keep the exception out of unrelated listings.
+
 ### Douyin Mall Product Images
 
 - For products entering Douyin Mall recommendation surfaces, keep the main image and detail page clear and undistorted. The current Douyin Mall rule lists heavy watermarks, text that obscures the product, stitched/collage images, compression distortion, and other low-quality or misleading presentation as image-quality failures.

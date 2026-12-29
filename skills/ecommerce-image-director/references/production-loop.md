@@ -108,6 +108,14 @@ For a product sold online in China, check the current `网络销售重点工业�
 - Compare title, attributes, visible image text, physical label, document scope, links, claims, and fulfillment SKU before release. Treat a certificate/report change, model change, recall, expiry, or list/category update as a re-approval trigger for every affected listing and derivative.
 - Do not convert this disclosure duty into a universal crowded-main-image template. Route mandatory information to the platform's actual fields and detail-page evidence, then apply separate category-specific main-image slots where they exist.
 
+### 3F. Packaging And Formula Changes
+
+For TikTok Shop Philippines, review each affected SKU before refreshing its listing:
+
+1. Confirm the version being shipped against stock and dated photos of the old and current packaging. If both versions are in stock, resolve which version buyers will receive before approving the images. Route a different product or variant to a new SKU or listing.
+2. Replace outdated sales images. Build the comparison from verified photos with editable labels for the previous and current versions. For a formula change with identical packaging, identify the confirmed difference using the two label records. Keep the description consistent with the comparison.
+3. Preview each selectable SKU on mobile. Check that the current version is clear, the comparison reads as a change rather than a two-pack, and the description matches the physical product. Save the approved photos and listing screenshots. Recheck reused covers and ads for stale packaging.
+
 ### 4. Generation Notes
 
 For each generated image, record:

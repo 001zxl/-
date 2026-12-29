@@ -1,5 +1,9 @@
 # Source Log
 
+## 2026-12-29 Update
+
+- Added a Philippines-specific listing check from TikTok Shop's October 14 seller guide and October 15 and November 26 reminders. The guidance calls for current photos, a labeled comparison and a description update after packaging or formula changes. A different product or variant needs a new SKU or listing. The secondary-image placement and stock checks are production recommendations. https://seller-ph.tiktok.com/university/essay?knowledge_id=4242821797644040 and https://seller-ph.tiktok.com/university/essay?knowledge_id=4293090979333905
+
 ## 2026-12-28 Update
 
 - Ideogram's December 23 guide reports nine Medium-quality 4.6 teapot generations. One exact replay matched pixel for pixel, while a color-only prompt change with the same seed reversed the teapot. The hosted Generate API documents the seed range, returned seed and prompt rewriting controls. Added recipe capture, paired prompt comparisons and colorway checks. The December 24 lamp-ad test covered 50 lines across 11 images for a fictional brand. Its spelling result leaves real packaging accuracy to SKU-level review. https://ideogram.ai/blog/what-is-a-seed-in-ai-image-generation/ and https://developer.ideogram.ai/api-reference/images/generate/ideogram-4-6 and https://ideogram.ai/blog/best-ai-ad-generators/

@@ -94,6 +94,12 @@ Keep marketplace listing assets separate from feed posts, ads, livestream covers
 
 This does not prohibit bold text, stickers, generated scenes, or creator-style hooks in separate promotional placements when those placements allow them. Never reuse a promotional cover as a PDP main image without a fresh compliance check.
 
+### TikTok Shop Philippines Product Updates
+
+- When packaging or formula changes, promptly update the listing photos and description to match what buyers receive. Show the current package and add a clearly labeled old-versus-new comparison image. State the verified change in the description. Check the physical label, size and specifications against the shipped item.
+- Use a new SKU or listing for a genuinely different product or variant. A comparison image documents a change to the same product.
+- Suggested layout: lead with the current product and use a secondary image for the comparison, subject to the category's image rules. The Philippines guidance does not specify a comparison slot. Verify local requirements before applying this workflow elsewhere.
+
 ### TikTok Shop United States LIVE Auction Listings
 
 - For LIVE Auction listings, apply the December 3 pre-publication review as a separate gate from the ordinary PDP image baseline. The main image must clearly show the actual auction item, and the title must identify the same item; a gavel graphic, logo, placeholder, irrelevant image, or mismatched main image can block publication.

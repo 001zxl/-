@@ -1,5 +1,9 @@
 # Source Log
 
+## 2026-12-30 Update
+
+- Rechecked the Google Merchant Center lifestyle attribute. Its dedicated page specifies up to five images, a 600 x 600 px minimum, a width-to-height range of 2:3 to 2:1, and restrictions on overlays and padding. The general image guide groups technical requirements together, while the January 31, 2027 announcement names only primary and additional images for the 500 px floor. Use the field-specific limits for scene exports. https://support.google.com/merchants/answer/9103186?hl=en and https://support.google.com/merchants/answer/18353357?hl=en-GB and https://support.google.com/merchants/answer/16989427?hl=en
+
 ## 2026-12-29 Update
 
 - Added a Philippines-specific listing check from TikTok Shop's October 14 seller guide and October 15 and November 26 reminders. The guidance calls for current photos, a labeled comparison and a description update after packaging or formula changes. A different product or variant needs a new SKU or listing. The secondary-image placement and stock checks are production recommendations. https://seller-ph.tiktok.com/university/essay?knowledge_id=4242821797644040 and https://seller-ph.tiktok.com/university/essay?knowledge_id=4293090979333905

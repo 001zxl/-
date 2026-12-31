@@ -1,5 +1,9 @@
 # Source Log
 
+## 2026-12-31 Update
+
+- Added the missing fresh-food checks from Xiaohongshu's third-party merchant rule (`小红书第三方商家生鲜食品行业管理规范`, revised June 18 and effective June 25, 2026). Sections 6.2–6.3 cover the 3–9 main images, front view, packaging, label photographs, fruit specifications and ripening guidance. The three-image example and mobile review are production recommendations. Reviewed the indexed official text. The live page returned no readable body. https://school.xiaohongshu.com/rule/detail/136/1272
+
 ## 2026-12-30 Update
 
 - Rechecked the Google Merchant Center lifestyle attribute. Its dedicated page specifies up to five images, a 600 x 600 px minimum, a width-to-height range of 2:3 to 2:1, and restrictions on overlays and padding. The general image guide groups technical requirements together, while the January 31, 2027 announcement names only primary and additional images for the 500 px floor. Use the field-specific limits for scene exports. https://support.google.com/merchants/answer/9103186?hl=en and https://support.google.com/merchants/answer/18353357?hl=en-GB and https://support.google.com/merchants/answer/16989427?hl=en

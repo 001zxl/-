@@ -19,6 +19,8 @@ Platform gate: for a new TikTok Shop United States Food & Beverage listing, tran
 
 Douyin selected-fresh-food badge gate: the `严选鲜食` mark is a platform-controlled store and product-page identifier, not a general food-quality claim. Use it in a main image, livestream visual, offline package, or shipping material only when the seller has current platform authorization, the exact SKU and Douyin order/channel are covered, and the mark follows the supplied size, color, material, placement, and design without modification. Remove it when eligibility or authorization ends. Do not expand the badge into claims such as `食安保障`, `平台质检每一件`, or `绝对新鲜`; the badge does not mean that the platform guarantees each product's safety, quality, or freshness.
 
+Xiaohongshu fresh-food listings: show the sale unit as shipped. For fruit with multiple grades, explain what changes between SKUs, such as diameter, weight per fruit, net weight or count. Use a labeled size guide in the detail page when it helps buyers compare grades. For fruit sold before it is ready to eat, pair the seller's verified ripening instructions and timing with photos of the relevant stages.
+
 ### Beauty, Skincare, Personal Care
 
 Proof needs: texture, routine, ingredient mood, shade/color, packaging premium feel, compliant efficacy.
